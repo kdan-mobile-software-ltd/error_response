@@ -988,6 +988,9 @@ task_not_viewed:
 file_content_not_match:
   error_code: 400_942
   error_message: should read the file first and match the original content
+too_many_cc:
+  error_code: 400_943
+  error_message: too many cc
 invalid_gateway_request:
   error_code: 400_999
   error_message: invalid gateway request
