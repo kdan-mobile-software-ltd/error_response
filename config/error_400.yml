@@ -496,6 +496,12 @@ ecpay_invalid_invoice_info:
 ecpay_charge_pending:
   error_code: 400_181
   error_message: ecpay charge result is being confirmed
+invalid_sns_action:
+  error_code: 400_182
+  error_message: unsupported aws marketplace notification action
+invalid_callback_event:
+  error_code: 400_183
+  error_message: unsupported payment callback event type
 invalid_domain:
   error_code: 400_201
   error_message: invalid domain
