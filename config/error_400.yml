@@ -739,6 +739,9 @@ invalid_end_of_date:
 no_receipt_contract:
   error_code: 400_328
   error_message: current receipt don't have contract
+refund_amount_changed:
+  error_code: 400_329
+  error_message: refunded amount changed
 request_link_upload_initiate_failed:
   error_code: 400_401
   error_message: Initiate uploading via request link failed
